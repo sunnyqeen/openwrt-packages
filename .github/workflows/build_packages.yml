@@ -15,7 +15,6 @@ jobs:
           - ipq40xx/generic
           - rockchip/armv8
         version:
-          - releases/23.05.6
           - releases/24.10.8
     steps:
       - uses: actions/checkout@v4
